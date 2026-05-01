@@ -1,0 +1,22 @@
+div.sticky{
+    position: sticky;
+    left: 40px;
+    top: 0px;
+}
+div.fix{
+     position: fixed;
+    top: 40px;
+    right: 0px;
+}
+div.absolute{
+     position: absolute;
+    left: 40px;
+}
+div.relative{
+    position: relative;
+    left: 95px;
+}
+div{
+    opacity: 0.5;
+}
+
